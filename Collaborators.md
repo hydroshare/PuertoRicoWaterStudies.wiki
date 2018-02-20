@@ -1,5 +1,39 @@
-Archived and publicly accessible data on environmental variables unique to Puerto Rico, and damage
-unique to Hurricane Maria can help us understand and address time-sensitive recovery needs. 
-
 Our team is uniquely positioned to complete this work, as several team members are project investigators
 contributing to HydroShare (Horsburgh; Bales; Lenhardt), ODM2 (Horsburgh) and Landlab (Tucker, Istanbulluoglu, Hutton, Bandaragoda). Members of our team (Leon, Peckham) facilitate field sampling.  Collaborators in population health and biomedical informatics (Mooney, Stephens) oversee community education and extend the utility of the cyberinfrastructure in a public health context. Drinking water sample campaign experts (Edwards, Pieper, Rhoads) spearhead water sampling. 
+
+## Collaborators
+#### University of Washington (UW)
+Christina Bandaragoda, 
+Jim Phuong, 
+
+Sean Mooney is leading the development of new relationships between the project team and the
+clinical health research community.  
+
+
+Erkan Istanbulluoglu will identify Landlab process models which can be used for environmental analysis upstream of drinking water sources.
+
+Kari Stephens is advising the cyberinfrastructure team on population health needs assessments and co-lead a community water meeting with Puerto Rican residents who provide water samples for this study. She will coordinate a workshop for the population health research community, and advise on how to integrate environmental data with biomedical health informatics, with emphasis on data sharing architectures, governance, and electronic medical record systems.
+
+#### Virginia Tech (VT)  Amy Pruden
+Marc Edwards oversees all tasks and ensure reports, documentation, and publications completed by the Virginia Tech.
+Kelsey Pieper oversees sampling logistics and coordination between Virginia Tech and Puerto Rico collaborators, developing sampling materials, organizing, and tracking of required laboratory data. William Rhoads oversees the sampling operations and water microbial analysis of the project, implementation and evaluation of laboratory activities at Virginia Tech. Amy Pruden is overseeing the collection and analysis of microbial communities in drinking water samples and supporting the collaboration of this project with concurrent NSF funded Partnership for International Research and Education (PIRE) project.  
+
+#### Consortium of Universities Allies for Hydrologic Science (CUAHSI)
+Jerad Bales is coordinating this project within CUAHSI activities, including collaboration with the Hurricanes Harvey and Irma RAPID project, and leadership for CUAHSI activities.  Emily Clark and Liza Brazil will build and maintain a web portal for (1) accessing Maria resources in HydroShare and (2) inform and update the hydrologic community on Maria project activities, and 3) maintain a landing page in HydroShare for the project team and will work with the team to facilitate data archival in HydroShare.
+
+#### Luquillo Critical Zone Observatory (LCZO)
+Miguel Leon (University of Pennsylvania) data manager for LCZO and is compiling, documenting and archiving drinking water quality sample data with relevant associated environmental datasets, metadata and contextual datasets from Hurricane Maria. He is setting up an instance of ODM2 Admin, water one flow web services (WOFpy), and ODM2PythonAPI for these data.  William McDowell is the lead PI of LCZO and supporting the sharing of CZO data on HydroShare.
+
+#### Utah State University
+Jeff Horsburgh leads integration of data with Version 2 of the Observations Data Model (ODM2) and design of a referenced data resource for HydroShare. Amber Jones coordinates data management, integration with ODM2, and setting up and
+populating operational datasets/databases. David Tarboton is the PI of the HydroShare NSF project and RAPID data archiving project for hurricane's Harvey and Irma. 
+
+#### Community Surface Dynamics Modeling System (CSDMS) 
+Eric Hutton is the Senior Software Engineer with experience in multi-language codes, sediment transport and
+geophysical model development, and model coupling. Eric is overseeing and coordinating the software development necessary to ingest and use the identified data into the Landlab framework.   Greg Tucker is the Director of CSDMS and PI on the NSF Landlab project.  Lynn McCready is supporting the organization of planning and user testing workshops. 
+
+#### Renaissance Computing (RENCI) 
+Christopher Lenhardt provides guidance for data management and curation tasks and coordination with other relevant projects at RENCI.
+
+#### University of Colorado Boulder
+Scott Peckham is advising on the semantic mediation between environmental and health research data and model metadata. As a part-time resident of Puerto Rico who experienced Irma and Maria, Peckham providing logistic and travel advice for our workshop in Puerto Rico.
