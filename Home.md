@@ -15,8 +15,8 @@ Kelsey Pieper oversees sampling logistics and coordination between Virginia Tech
 #### Consortium of Universities Allies for Hydrologic Science (CUAHSI)
 Jerad Bales is coordinating this project within CUAHSI activities, including collaboration with the Hurricanes Harvey and Irma RAPID project, and leadership for CUAHSI activities.  Emily Clark and Liza Brazil will build and maintain a web portal for (1) accessing Maria resources in HydroShare and (2) inform and update the hydrologic community on Maria project activities, and 3) maintain a landing page in HydroShare for the project team and will work with the team to facilitate data archival in HydroShare.
 
-#### Luquillo Critical Zone Observatory (CZO)
-Miguel Leon (University of Pennsylvania) is compiling, documenting and archiving drinking water quality sample data with relevant associated environmental datasets, metadata and contextual datasets from Hurricane Maria. He is setting up an instance of ODM2 Admin, water one flow web services (WOFpy), and ODM2PythonAPI for these data.  William McDowell is the PI of the Luquillo CZO and supporting the sharing of CZO data on HydroShare.
+#### Luquillo Critical Zone Observatory (LCZO)
+Miguel Leon (University of Pennsylvania) data manager for LCZO and is compiling, documenting and archiving drinking water quality sample data with relevant associated environmental datasets, metadata and contextual datasets from Hurricane Maria. He is setting up an instance of ODM2 Admin, water one flow web services (WOFpy), and ODM2PythonAPI for these data.  William McDowell is the lead PI of LCZO and supporting the sharing of CZO data on HydroShare.
 
 #### Utah State University
 Jeff Horsburgh leads integration of data with Version 2 of the Observations Data Model (ODM2) and design of a referenced data resource for HydroShare. Amber Jones coordinates data management, integration with ODM2, and setting up and
