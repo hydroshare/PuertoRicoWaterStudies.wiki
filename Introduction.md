@@ -10,6 +10,7 @@ of Puerto Rico Ricardo Rosselló has initiated an effort to restore electricity 
 December 15, but this projection is uncertain - leading to an ongoing water supply crisis and burden of
 disease upon Puerto Rico’s population health [4]. We believe the efficacy of recovery efforts from natural
 disasters can be improved with data-driven information on the current needs and future risks.
+
 In recent floods caused by Hurricanes Harvey and Irma, members of our team conducted drinking
 water sampling campaigns to examine public health concerns resulting from natural disasters, as residents
 may be exposed to waterborne pathogens in contaminated drinking water [5]. Members of our team are
@@ -25,18 +26,18 @@ model earth surface processes: a) Observation data model (ODM2) is an informatio
 observations at point locations [6;7]; b): Landlab is a python toolkit for modeling earth surface processes
 [8]; c) ongoing development is led by the Renaissance Computing Institute (RENCI), which specializes in
 deploying advanced technologies to enable research discovery and practical innovation.
-In this project, we will design and test a prototype scientific cyberinfrastructure that integrates
+
+In this project, we design and test a prototype scientific cyberinfrastructure that integrates
 existing hardware and software platforms for data storage, data curation, data analytics, and tools to
 support water resource assessments following natural disasters that cause loss of public utilities. The
-heterogeneous datasets from Puerto Rico after Hurricane Maria may contribute crucial information about
+heterogeneous datasets from Puerto Rico after Hurricane Maria contribute crucial information about
 geospatial factors and population health trends in the wake of mass resource and infrastructure loss. The
-efforts to archive and integrate these datasets will highlight unmet cyberinfrastructure needs, providing
+efforts to archive and integrate these datasets highlight unmet cyberinfrastructure needs, providing
 new functional requirements that may be addressed with innovative use or adaptation of existing
 cyberinfrastructure and/or the development of new integrative data standards. To extend this framework
-to public health research, we propose to collect and analyze drinking water samples for microbial and
+to public health research, we have collected and analyzed drinking water samples for microbial and
 inorganic contaminants. Our platform is suitable for integration with cyberinfrastructure supporting
-human health, including public health systems, electronic health records or clinical research datasets - but
-we do not yet have data sharing agreements to test this with health research users. Through this
-opportunity to examine unmapped environmental risks based on baseline and disaster conditions, we can
+human health, including public health systems, electronic health records or clinical research datasets - we are developing data sharing agreements to test this with health research users. Through this
+opportunity to examine unmapped environmental risks based on baseline and disaster conditions, we
 integrate environmental and public health datasets to address population health and public health
 concerns.
