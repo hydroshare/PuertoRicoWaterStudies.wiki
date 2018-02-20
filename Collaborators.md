@@ -33,4 +33,4 @@ geophysical model development, and model coupling. Eric is overseeing and coordi
 ****Scott Peckham**** is advising on the semantic mediation between environmental and health research data and model metadata. As a part-time resident of Puerto Rico who experienced Irma and Maria, he is providing logistic and travel advice for our workshop in Puerto Rico.  
 
 ### Olin College
-****Tim Ferguson-Sauder****
+****Tim Ferguson-Sauder****is developing science communication tools customized for drinking water contamination education for users of community water systems in Puerto Rico. 
