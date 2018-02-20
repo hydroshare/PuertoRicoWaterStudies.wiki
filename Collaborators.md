@@ -8,6 +8,11 @@ contributing to HydroShare (Horsburgh; Bales; Lenhardt), ODM2 (Horsburgh) and La
 ### Virginia Tech (VT)  
 ****Marc Edwards**** oversees all tasks and ensure reports, documentation, and publications completed by the Virginia Tech. ****Kelsey Pieper**** oversees sampling logistics and coordination between Virginia Tech and Puerto Rico collaborators, developing sampling materials, organizing, and tracking of required laboratory data. ****William Rhoads**** oversees the sampling operations and water microbial analysis of the project, implementation and evaluation of laboratory activities at Virginia Tech. ****Amy Pruden**** is overseeing the collection and analysis of microbial communities in drinking water samples and supporting the collaboration of this project with concurrent NSF funded Partnership for International Research and Education (PIRE) project.  
 
+### Center for Environmental Education Conservation and Research of Inter American University of Puerto Rico (CECIAIA-UPR)
+****Graciela Toro-Ramirez**** is providing access to laboratories in Puerto Rico, field and laboratory equipment, 
+performing analysis,collaborate in the field sampling campaign, identify systems to be sample, coordinates sampling in
+system (distribution, sources, and storage). Graciela is introducing the VT team to contacts and coordinate field activities where system representatives need to be present.  She  is designing strategies to engage medical personnel as respondents in the use of databases for reporting drinking water information related to patient health history and collaborating with Carolina State University (NSCU) to collect data that can inform watershed hydrologic models. 
+
 ### Consortium of Universities Allies for Hydrologic Science (CUAHSI)
 ****Jerad Bales**** is coordinating this project within CUAHSI activities, including collaboration with the Hurricanes Harvey and Irma RAPID project, and leadership for CUAHSI activities.  ****Emily Clark**** and ****Liza Brazil**** will build and maintain a web portal for (1) accessing Maria resources in HydroShare and (2) inform and update the hydrologic community on Maria project activities, and 3) maintain a landing page in HydroShare for the project team and will work with the team to facilitate data archival in HydroShare.
 
@@ -26,11 +31,6 @@ geophysical model development, and model coupling. Eric is overseeing and coordi
 
 ### University of Colorado Boulder
 ****Scott Peckham**** is advising on the semantic mediation between environmental and health research data and model metadata. As a part-time resident of Puerto Rico who experienced Irma and Maria, he is providing logistic and travel advice for our workshop in Puerto Rico.  
-
-### Center for Environmental Education Conservation and Research of Inter American University of Puerto Rico (CECIAIA-UPR)
-****Graciela Toro-Ramirez**** is providing access to laboratories in Puerto Rico, field and laboratory equipment, 
-performing analysis,collaborate in the field sampling campaign, identify systems to be sample, coordinates sampling in
-system (distribution, sources, and storage). Graciela is introducing the VT team to contacts and coordinate field activities where system representatives need to be present.  She  is designing strategies to engage medical personnel as respondents in the use of databases for reporting drinking water information related to patient health history and collaborating with Carolina State University (NSCU) to collect data that can inform watershed hydrologic models. 
 
 ### Olin College
 ****Tim Ferguson-Sauder****
