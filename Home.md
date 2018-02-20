@@ -8,11 +8,12 @@ The National Science Foundation  [Software Infrastructure for Sustainable Innova
 #### University of Washington (UW)
 Christina Bandaragoda, Sean Mooney, Kari Stephens, Jim Phuong, Erkan Istanbulluoglu – University of Washington
 
-#### Virginia Tech (VT)
-Marc Edwards, Amy Pruden, Kelsey Pieper, William Rhoads
+#### Virginia Tech (VT)  Amy Pruden
+Marc Edwards oversees all tasks and ensure reports, documentation, and publications completed by the Virginia Tech.
+Kelsey Pieper oversees sampling logistics and coordination between Virginia Tech and Puerto Rico collaborators, developing sampling materials, organizing, and tracking of required laboratory data. William Rhoads oversees the sampling operations and water microbial analysis of the project, implementation and evaluation of laboratory activities at Virginia Tech. Amy Pruden is supporting the collaboration of this project with concurrent NSF funded Partnership for International Research and Education (PIRE) project.  
 
 #### Consortium of Universities Allies for Hydrologic Science (CUAHSI)
-Jerad Bales, Emily Clark, Liza Brazil
+Jerad Bales is coordinating this project within CUAHSI activities, including collaboration with the Hurricanes Harvey and Irma RAPID project, and leadership for CUAHSI activities.  Emily Clark and Liza Brazil will build and maintain a web portal for (1) accessing Maria resources in HydroShare and (2) inform and update the hydrologic community on Maria project activities, and 3) maintain a landing page in HydroShare for the project team and will work with the team to facilitate data archival in HydroShare.
 
 #### Luquillo Critical Zone Observatory (CZO)
 Miguel Leon (University of Pennsylvania) is compiling, documenting and archiving drinking water quality sample data with relevant associated environmental datasets, metadata and contextual datasets from Hurricane Maria. He is setting up an instance of ODM2 Admin, water one flow web services (WOFpy), and ODM2PythonAPI for these data.  William McDowell is the PI of the Luquillo CZO and supporting the sharing of CZO data on HydroShare.
