@@ -1,0 +1,1 @@
+![](https://www.hydroshare.org/django_irods/download/0c9d72302aec43d3afc4d18637670947/data/contents/AGUPosterDiagram.JPG)
