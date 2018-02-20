@@ -3,16 +3,9 @@ contributing to HydroShare (Horsburgh; Bales; Lenhardt), ODM2 (Horsburgh) and La
 
 ## Collaborators
 #### University of Washington (UW)
-Christina Bandaragoda, 
-Jim Phuong, 
+Christina Bandaragoda , 
 
-Sean Mooney is leading the development of new relationships between the project team and the
-clinical health research community.  
-
-
-Erkan Istanbulluoglu will identify Landlab process models which can be used for environmental analysis upstream of drinking water sources.
-
-Kari Stephens is advising the cyberinfrastructure team on population health needs assessments and co-lead a community water meeting with Puerto Rican residents who provide water samples for this study. She will coordinate a workshop for the population health research community, and advise on how to integrate environmental data with biomedical health informatics, with emphasis on data sharing architectures, governance, and electronic medical record systems.
+Jim Phuong is a UW School of Medicine PhD Candidate in Biomedical Informatics and Medical Education studying computationally intensive data-driven knowledge discovery in health research. He is facilitating the collection of socio-demographic information for the spatio-temporal data archive.  Sean Mooney is leading the development of new relationships between the project team and the clinical health research community.  *Erkan Istanbulluoglu* will identify Landlab process models which can be used for environmental analysis upstream of drinking water sources.   *Kari Stephens* is advising the cyberinfrastructure team on population health needs assessments and co-lead a community water meeting with Puerto Rican residents who provide water samples for this study. She will coordinate a workshop for the population health research community, and advise on how to integrate environmental data with biomedical health informatics, with emphasis on data sharing architectures, governance, and electronic medical record systems.
 
 #### Virginia Tech (VT)  Amy Pruden
 Marc Edwards oversees all tasks and ensure reports, documentation, and publications completed by the Virginia Tech.
@@ -36,4 +29,11 @@ geophysical model development, and model coupling. Eric is overseeing and coordi
 Christopher Lenhardt provides guidance for data management and curation tasks and coordination with other relevant projects at RENCI.
 
 #### University of Colorado Boulder
-Scott Peckham is advising on the semantic mediation between environmental and health research data and model metadata. As a part-time resident of Puerto Rico who experienced Irma and Maria, Peckham providing logistic and travel advice for our workshop in Puerto Rico.
+Scott Peckham is advising on the semantic mediation between environmental and health research data and model metadata. As a part-time resident of Puerto Rico who experienced Irma and Maria, Peckham providing logistic and travel advice for our workshop in Puerto Rico.  
+
+
+#### Center for Environmental Education Conservation and Research of Inter American University of Puerto Rico (CECIAIA-UPR)
+Graciela Toro-Ramirez 
+
+#### Olin College
+Tim Ferguson-Sauder
