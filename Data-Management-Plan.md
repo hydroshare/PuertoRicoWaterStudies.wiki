@@ -25,7 +25,7 @@ All HydroShare resources have a landing page the displays the resource’s metad
  
 HydroShare will serve as the archival system for results from this project. Curated research products (e.g., datasets, models, etc.) published in HydroShare are citable for use in peer-reviewed journal articles, conference presentations and proceedings, and other formal publications using a formal digital object identifier (DOI). HydroShare and all of its attendant systems are hosted on fault-tolerant, enterprise-class servers dedicated to the HydroShare system and housed in the Renaissance Computing Institute’s (RENCI’s) managed, climate controlled, UPS-backed information technology facility, ensuring the reliability of the HydroShare system. All source code developed as part of this project will be openly shared in GitHub repositories associated with the HydroShare project.
 
-# Field data collection with collaborators
+# Drinking water campaign data sharing with collaborators
 
 1. Data will be made publicly available on HydroShare when peer-reviewed articles reporting the data are submitted.
 2. Data reporting will include all details about the samples (pH, temperature, gene copies, culture numbers, etc).
