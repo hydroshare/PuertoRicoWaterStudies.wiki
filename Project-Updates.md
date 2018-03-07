@@ -1,0 +1,54 @@
+
+# Latest Update
+
+### March 3, 2018  
+For reference, the contents of the original proposal plus updates are currently available on this Github website: [PuertoRicoWaterStudies/wiki](https://github.com/hydroshare/PuertoRicoWaterStudies/wiki)
+
+Portions of the webpage that require review by the team include the recently updated [Collaborators](https://github.com/hydroshare/PuertoRicoWaterStudies/wiki/Collaborators) page, and the [Drinking Water campaign data protection and sharing](https://github.com/hydroshare/PuertoRicoWaterStudies/wiki/Data-Management-Plan)  section at the bottom of the Data Management Plan page.  Please let me know if you have edits - would you like to include your students?.
+
+Virginia Tech is currently collecting water samples in Puerto Rico with Graciela's support, with analysis planned for April-May. I am working on coordinating smaller design workshop/meetings for May-June when we have had time to get this data into HydroShare, and we can collect user data on infrastructure design.
+
+# Upcoming Activities
+
+# Update Log (reverse chronology)
+
+### February 23, 2018
+Although most of us are just beginning our work on this project, the Virginia Tech team has been working hard to coordinate the drinking water data collection scheduled for Feb 24-March 11.  We have a new project collaborator,  Graciela Ramírez Toro, who is Director of the Center for Environmental Education, Conservation and Research of the Inter American University (IAU) of Puerto Rico. She has been gracious enough to help coordinate and design a field campaign which would not have been possible without her help, and we hope this work will contribute to her 15+ years of drinking water data collection before hurricane Maria.  I would also like to introduce Tim Ferguson-Sauder, a Olin College faculty who has received support from his college to work on science communication and design with us this summer; and Julia Hart, a writer and communications expert with UW Freshwater.  Please click here to see the full list of collaborators  (and update if edits are needed). 
+
+We will be in touch more frequently from now through November and I would like to schedule a bi-weekly regular meeting.  Could I get a quick response on whether Tuesday's (afternoon-EST or morning PST) are a good time to meet?  If I get too many varied responses, I'll set up a Doodle poll to find a time.  
+
+We have two HydroShare groups initiated for published our public and confidential data archives: Puerto Rico Water Studies and Puerto Rico Water Studies: Confidential.  We will be working closely with VT and IAU colleagues to determine how we use HydroShare to design standards of practice for using  cyberinfrastructure  to support drinking water and post-disaster data collection and future research uses.  
+
+We have two online press releases available. Let me know if your institution wants to include this project in their outreach. Here is an example from UW eScience Institute: RAPID grant awarded for Puerto Rico research and from RENCI: Delving into the data from Hurricane Maria. 
+
+We now have a HydroShare/PuertoRicoWaterStudies Github repository where we have started tracking Issues and a Wiki for documenting our project work.  If you have not done so already, please let Jim Phuong (jphuong@uw.edu) know your Github User ID if you would like to be added as a collaborator to this repository. 
+
+### December 12, 2017
+Yesterday we got news that our RAPID has been awarded - this was the final step in the NSF Fastlane administrative system that allows us to begin the project.  Congratulations!
+
+Here are some requests, notifications, opportunities and housekeeping that will guide our next steps.  I would allocate 5-10 minutes to read this email and respond to HydroShare related requests.  
+1. We proposed to use HydroShare as a Central repository, but will also distribute through other community and domain specific websites.   I have uploaded the proposal (full Fastlane pdf and Distribution version) and clarifications to [this HydroShare resource](https://www.hydroshare.org/resource/0a613cda3ce34454ba6cacfc2c2d530d/). 
+
+Requests:  
+
+a) Please join HydroShare and complete your profile.   We will use the profiles to make a group introduction slide show that everyone can browse before/during virtual meetings.  Once you are a HydroShare user, we can add you as authors, owners, and contributors to this and new resources that are created.   
+
+b) Please use this resource when citing this project, we can digitally add it as metadata using the HydroShare 'derived from' feature in our future work. 
+
+c) Please let Jim Phuong (jphuong@uw.edu) and I know if you have questions and preferences on sharing settings and authorship.  This will help us coordinate the development of a team data sharing and publication policy. 
+
+2. The American Geophysical annual meeting is this week.  I received late special permission to include a poster that describes our proposal.   The printed version includes all of your names, but I would like to coordinate a three week review period where I hope you have the opportunity to contribute to the digital version.   This is a [link the the public pdf version you can download](https://www.hydroshare.org/django_irods/download/0c9d72302aec43d3afc4d18637670947/data/contents/Almost%20Like%20Maria%20poster_BandaragodaAGU2017.pdf) without being a HydroShare user.   This is a [link the poster HydroShare resource](https://www.hydroshare.org/resource/0c9d72302aec43d3afc4d18637670947/). 
+
+Requests: Please review the pdf or Google Slide and let Jim Phuong (jphuong@uw.edu) and I know if you have edits and your preferences for being included on this poster.  Once you have completed 1) above, we will apply the metadata related to your contributions.  I aim to finalize and formally publish the poster HydroShare Resource by January 8, 2018.   We can use this as a communication tool at workshops for orienting colleagues who are new to the project.   
+
+3. Drinking Water Working Group - Notification: The Virginia Tech team can now start planning their Water Sampling Data Collection campaign in Puerto Rico. I'll work directly with Kelsey Pieper and update the full team when we know the next steps.  
+
+4: Health Researchers Working Group meeting:  Great news! The UW eScience Institute has generously offered to support a UW Seattle campus workshop for health research users of our emerging infrastructure.  
+
+Opportunity:  If you would like to be involved in user experience design for Health Researchers, please fill out this Doodle poll for a early January meeting to start coordinating the first steps for user-based design.   
+
+5.  Housekeeping: Team Communications, including this email, will be stored in the UW Google Drive Folder:  Freshwater/Projects/RAPID Almost Like Maria.  This will facilitate engaging students on projects using this data and infrastructure.  In the future we will move this type of information to a project blog or Slack channel.  Let me know if you have strong opinions about NOT wanting detailed information in emails like this, and have a preferred communication strategy for large group projects.  
+
+6.  Project Landing Page - CUAHSI is our partner who will be helping coordinate our primary outreach and landing page.  Opportunity:  If you have opinions and preferences about our outreach and data sharing processes, please email me and I will include you on communications with our CUAHSI team as we plan next steps.  
+
+ 
