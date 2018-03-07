@@ -10,14 +10,37 @@ Virginia Tech is currently collecting water samples in Puerto Rico with Graciela
 
 # Upcoming Activities
 
+**March**: Puerto Rico Field Trip and Analysis (after March 11); start bi-weekly All-Team meetings
+
+**April**:  Data Analysis by CECIA and VT (molecular work completed)
+
+**May**:  Data Analysis by CECIA and VT (data completion expected; 16s amplicon sequencing finished TBD;  SI2 PI meeting (short presentation on project to NSF May 30)
+
+**June**: User Testing and resiliency planning in PR at LCZO meeting, w/CECIA, and w/non-PRASA selected pilot
+
+**July**:  Data Science for Social Good App development (proposed) for health researchers
+
+**Aug**: Continued development
+
+**Sept**:  Publication writing
+
+**Oct**: Publication writing
+
+**Nov**: (Optimistic) Switch public data from private to public.  Publish AGU EOS article on RAPID hurricane data archive on HydroShare (with Harvey and Irma). 
+
+# Links to previous work
+**January** Tasks: [See Github Issue](https://github.com/hydroshare/PuertoRicoWaterStudies/issues/1)
+
+**February** Tasks: [See Github Issue](https://github.com/hydroshare/PuertoRicoWaterStudies/issues/2), Field Campaign Design, Add Graciela to RAPID
+
 # Update Log (reverse chronology)
 
 ### February 23, 2018
-Although most of us are just beginning our work on this project, the Virginia Tech team has been working hard to coordinate the drinking water data collection scheduled for Feb 24-March 11.  We have a new project collaborator,  Graciela Ramírez Toro, who is Director of the Center for Environmental Education, Conservation and Research of the Inter American University (IAU) of Puerto Rico. She has been gracious enough to help coordinate and design a field campaign which would not have been possible without her help, and we hope this work will contribute to her 15+ years of drinking water data collection before hurricane Maria.  I would also like to introduce Tim Ferguson-Sauder, a Olin College faculty who has received support from his college to work on science communication and design with us this summer; and Julia Hart, a writer and communications expert with UW Freshwater.  Please click here to see the full list of collaborators  (and update if edits are needed). 
+Although most of us are just beginning our work on this project, the Virginia Tech team has been working hard to coordinate the drinking water data collection scheduled for Feb 24-March 11.  We have a new project collaborator,  [Graciela Ramírez Toro](http://www.inter.edu/c-e-c-i-a/personal/), who is Director of the Center for Environmental Education, Conservation and Research of the Inter American University (IAU) of Puerto Rico. She has been gracious enough to help coordinate and design a field campaign which would not have been possible without her help, and we hope this work will contribute to her 15+ years of drinking water data collection before hurricane Maria.  I would also like to introduce Tim Ferguson-Sauder, a Olin College faculty who has received support from his college to work on science communication and design with us this summer; and Julia Hart, a writer and communications expert with UW Freshwater.  Please click here to see the full list of collaborators  (and update if edits are needed). 
 
 We will be in touch more frequently from now through November and I would like to schedule a bi-weekly regular meeting.  Could I get a quick response on whether Tuesday's (afternoon-EST or morning PST) are a good time to meet?  If I get too many varied responses, I'll set up a Doodle poll to find a time.  
 
-We have two HydroShare groups initiated for published our public and confidential data archives: Puerto Rico Water Studies and Puerto Rico Water Studies: Confidential.  We will be working closely with VT and IAU colleagues to determine how we use HydroShare to design standards of practice for using  cyberinfrastructure  to support drinking water and post-disaster data collection and future research uses.  
+We have two HydroShare groups initiated for published our public and confidential data archives: [Puerto Rico Water Studies](https://www.hydroshare.org/group/43) and [Puerto Rico Water Studies: Confidential](https://www.hydroshare.org/group/42).  We will be working closely with VT and IAU colleagues to determine how we use HydroShare to design standards of practice for using  cyberinfrastructure  to support drinking water and post-disaster data collection and future research uses.  
 
 We have two online press releases available. Let me know if your institution wants to include this project in their outreach. Here is an example from UW eScience Institute: RAPID grant awarded for Puerto Rico research and from RENCI: Delving into the data from Hurricane Maria. 
 
