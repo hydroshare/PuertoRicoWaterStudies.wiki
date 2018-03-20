@@ -11,7 +11,7 @@ contributing to HydroShare (Horsburgh; Bales; Lenhardt), ODM2 (Horsburgh) and La
 ### Center for Environmental Education Conservation and Research of Inter American University of Puerto Rico (CECIAIA-UPR)
 ****Graciela Toro-Ramirez**** is providing access to laboratories in Puerto Rico, field and laboratory equipment, 
 performing analysis,collaborate in the field sampling campaign, identify systems to be sample, coordinates sampling in
-system (distribution, sources, and storage). Graciela is introducing the VT team to contacts and coordinate field activities where system representatives need to be present.  She  is designing strategies to engage medical personnel as respondents in the use of databases for reporting drinking water information related to patient health history and collaborating with Carolina State University (NSCU) to collect data that can inform watershed hydrologic models. 
+system (distribution, sources, and storage). Graciela is introducing the VT team to contacts and coordinate field activities where system representatives need to be present.  She  is designing strategies to engage medical personnel as respondents in the use of databases for reporting drinking water information related to patient health history and collaborating with North Carolina State University (NCSU) to collect data that can inform watershed hydrologic models. 
 
 ### Consortium of Universities Allies for Hydrologic Science (CUAHSI)
 ****Jerad Bales**** is coordinating this project with ****Martin Seul****, Technical Director of CUAHSI data services, 
