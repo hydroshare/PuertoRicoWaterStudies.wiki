@@ -1,0 +1,1 @@
+https://cphs.berkeley.edu/hipaa/hipaa18.html
