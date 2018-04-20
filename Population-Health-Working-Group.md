@@ -25,6 +25,9 @@ What is the workshop plan? Are the participants part of the working group?
 
 Scenario - A hurricane has hit a remote island territory. There are reports that there is no power or clean water.  What data is available? What other information is needed for decision-making?  Economic status before and after hurricane. Location. Vulnerable populations. 
 
-Current resources to build scenario: 
-Quotes and excerpts from Puerto Rico public health assessment
-What are the priorities of various stakeholders? (3)
+**Current population health resources to build scenario: **
+Quotes and excerpts from Puerto Rico public health assessment (P1)
+What are the priorities of various stakeholders six months after the storm? (P3-4)
+NSF RAPID water quality samples 
+Environmental Data 
+Synthesis opportunities with Notebook and Storymaps
