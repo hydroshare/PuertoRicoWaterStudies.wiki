@@ -13,3 +13,7 @@ How do we maintain data provenance?
 Which licenses do we use?  
 
 Do I need to be a HydroShare user?
+
+What is the activity flow for population researchers? 
+
+Scenario - A hurricane has hit a remote island territory. There are reports that there is no power or clean water.  What data is available? What other information is needed for decision-making?  Economic status before and after hurricane. Location. Vulnerable populations. 
