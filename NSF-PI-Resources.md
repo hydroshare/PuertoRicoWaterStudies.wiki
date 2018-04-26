@@ -7,7 +7,7 @@ This work was supported by the National Science Foundation under collaborative R
 
 ACI 1761673
 
-####HydroShare Grant numbers are:   
+#### HydroShare Grant numbers are:   
 
 USU HydroShare 1 2012-2017, ACI 1148453
 
@@ -19,7 +19,7 @@ UNC Chapel Hill, RENCI HydroShare 2 2017-2021, OAC-1664018
 
 University of Illinois HydroShare 2 2017-2021, OAC-1664119
 
-####Landlab Funding 
+#### Landlab Funding 
 
 ACI-1148305 ACI-1450412 (PI:Erkan Istanbulluoglu),
 
