@@ -5,7 +5,7 @@ This work was supported by the National Science Foundation under collaborative R
 
 Collaborative Research RAPID grant for the 2017-2018 data archive for Hurricane Maria is ACI 1761673
 
-HydroShare Grant numbers are:   
+**HydroShare Grant numbers are:   **
 
 USU HydroShare 1 2012-2017, ACI 1148453
 
