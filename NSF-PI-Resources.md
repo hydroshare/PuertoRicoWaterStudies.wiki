@@ -1,3 +1,22 @@
+### Funding Acknowledgement Suggestions
+Please remember to acknowledge the following funding in your papers with text such as: 
+
+This work was supported by the National Science Foundation under collaborative RAPID grant OAC 1761673, as well as ACI 1148453 and 1148090  for the development of HydroShare  (http://www.hydroshare.org). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.
+
+Collaborative Research RAPID grant for the 2017-2018 data archive for Hurricane Maria is ACI 1761673
+
+HydroShare Grant numbers are:   
+
+USU HydroShare 1 2012-2017, ACI 1148453
+
+RENCI HydroShare 1 2012-2017, ACI 1148090  
+
+USU HydroShare 2 2017-2021, OAC-1664061
+
+UNC Chapel Hill, RENCI HydroShare 2 2017-2021, OAC-1664018
+
+University of Illinois HydroShare 2 2017-2021, OAC-1664119
+
 ### List of Authors/Collaborators 04/26/2018
 Christina Bandaragoda 1, Miguel Leon 2, Jimmy Phuong 3, Graciela Ramirez-Toro 4, Kelsey Pieper 5, William Rhoads 5, Tim Ferguson-Sauder 6, Jeffery S Horsburgh 7, Jerad Bales 8, Martin Seul 8,  Emily Clark 8, Sean Mooney 3, Kari Stephens 3, Erkan Istanbulluoglu 1, Julia Hart 1, Marc Edwards 5, Amy Pruden 5, Virginia Riquelme 5, Ishi Keenum 5, Ben Davis 5, Matthew Blair 5, Greg House 5, David G Tarboton 7, Amber Spackman Jones 7, Eric Hutton 9,10,11, Gregory E Tucker 9,10,11, Lynn McCready 9, Scott Dale Peckham 11, W. Christopher Lenhardt 13, Ray Idaszak 13, William G McDowell 13 
 
