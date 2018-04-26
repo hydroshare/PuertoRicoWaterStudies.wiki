@@ -19,6 +19,10 @@ UNC Chapel Hill, RENCI HydroShare 2 2017-2021, OAC-1664018
 
 University of Illinois HydroShare 2 2017-2021, OAC-1664119
 
+#### CUAHSI Awards
+
+EAR 1338606 
+
 #### Landlab Funding 
 
 ACI-1148305 ACI-1450412 (PI:Erkan Istanbulluoglu),
