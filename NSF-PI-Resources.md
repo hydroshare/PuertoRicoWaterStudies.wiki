@@ -3,11 +3,11 @@ Please remember to acknowledge the following funding in your papers with text su
 
 This work was supported by the National Science Foundation under collaborative RAPID grant OAC 1761673, as well as ACI 1148453 and 1148090 for the development of HydroShare  (http://www.hydroshare.org) and (++ edit here as needed). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.
 
-****Collaborative Research RAPID grant for the 2017-2018 data archive for Hurricane Maria ****
+#### Collaborative Research RAPID grant for the 2017-2018 data archive for Hurricane Maria
 
 ACI 1761673
 
-****HydroShare Grant numbers are:   ****
+####HydroShare Grant numbers are:   
 
 USU HydroShare 1 2012-2017, ACI 1148453
 
@@ -19,7 +19,7 @@ UNC Chapel Hill, RENCI HydroShare 2 2017-2021, OAC-1664018
 
 University of Illinois HydroShare 2 2017-2021, OAC-1664119
 
-****Landlab Funding ****
+####Landlab Funding 
 
 ACI-1148305 ACI-1450412 (PI:Erkan Istanbulluoglu),
 
