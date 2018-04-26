@@ -1,9 +1,10 @@
 ### Funding Acknowledgement Suggestions
 Please remember to acknowledge the following funding in your papers with text such as: 
 
-This work was supported by the National Science Foundation under collaborative RAPID grant OAC 1761673, as well as ACI 1148453 and 1148090  for the development of HydroShare  (http://www.hydroshare.org). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.
+This work was supported by the National Science Foundation under collaborative RAPID grant OAC 1761673, as well as ACI 1148453 and 1148090 for the development of HydroShare  (http://www.hydroshare.org) and (++ edit here as needed). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.
 
-Collaborative Research RAPID grant for the 2017-2018 data archive for Hurricane Maria is ACI 1761673
+**Collaborative Research RAPID grant for the 2017-2018 data archive for Hurricane Maria **
+ACI 1761673
 
 **HydroShare Grant numbers are:   **
 
