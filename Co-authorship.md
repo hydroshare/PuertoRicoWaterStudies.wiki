@@ -1,12 +1,12 @@
 
-In an effort to produce FAIR (Findable, Accessible, Interoperable, Reproducible) research products, this guidance document (draft) is intended to communicate with collaborating team members, students, and sponsors.  Please use this as an onboarding/offboarding tool to facilitate an ongoing and improved collaboration process that results in peer reviewed publications and public communications.   This page is a work in progress which we hope to make available on the HydroShare, Help pages and CUAHSI website as a model of how to work as a group to develop ongoing contributions between multiple collaborative projects. .  
+In an effort to produce FAIR (Findable, Accessible, Interoperable, Reproducible) research products, this guidance document (draft) is intended to communicate with collaborating team members, students, and sponsors.  Please use this as an onboarding/offboarding tool to facilitate an ongoing and improved collaboration process that results in peer reviewed publications and public communications.   This page is a work in progress which we hope to make available on the HydroShare, Help pages and CUAHSI website as a model of how to work as a group to develop ongoing contributions between multiple collaborative projects supported by the HydroShare cyberinfrastructure community web platform.  
 
 
 ### Defining Authorship
 
-Following Clement (2014), authors of HydroShare publications are asked to consider that... 
+Following Clement (2014), Huth (1982), Rennie and Flanigan (1994) and Rennie (2010), authors of publications are asked to consider that
 
-` ...the title “author ” is like the title “sculptor ” and such titles simply cannot be conferred on someone.[1,5] These titles can only be earned by an artist by creating a product. “Author ” is someone who goes on an intellectual journey full of twists and turns to create a unique product of his mind; he then shoulders the responsibility to produce a near perfect product. Potential coauthors who claim a share of this creative effort should ask themselves certain questions: Was I part of a significant stretch of this intellectual journey? Is this effort a near-perfect product of my mind? Can I shoulder some unique responsibilities and defend them? If the answers are yes then he or she should be a coauthor.`
+> the title “author ” is like the title “sculptor ” and such titles simply cannot be conferred on someone (Huth, 1982). These titles can only be earned by an artist by creating a product. “Author ” is someone who goes on an intellectual journey full of twists and turns to create a unique product of his mind; he then shoulders the responsibility to produce a near perfect product. Potential coauthors who claim a share of this creative effort should ask themselves certain questions: Was I part of a significant stretch of this intellectual journey? Is this effort a near-perfect product of my mind? Can I shoulder some unique responsibilities and defend them? If the answers are yes then he or she should be a coauthor.`
 
 HydroShare resources used to publish data related to a publication should list all authors using the HydroShare metadata fields.  Authors are requested to become HydroShare users and complete the HydroShare profile.  Author order is determined based on the journal, research community practices, and preferences of the co-authors. Author order is controlled by the resource owners, and any user with Edit permissions to the resource. 
 
@@ -28,9 +28,9 @@ Funding should include all contributing contracts between all institutions suppo
 Citations should be include all foundational work for which the current work has been made possible.  
 
 #### References 
-Clement, T. P. Authorship matrix A rational approach to quantify individual contributions and responsibilities in multi-author scientific articles. Sci. Eng. Ethics 2014 , 20, 345 −361. 
+Clement, T. P. Authorship matrix A rational approach to quantify individual contributions and responsibilities in multi-author scientific articles. Sci. Eng. Ethics 2014 , 20, 345−361. 
 
-Huth, E. Authorship from the reader ’s side. Ann. Int. Med. 1982 , 97, 613 −
+Huth, E. Authorship from the reader ’s side. Ann. Int. Med. 1982.
 
 Rennie, D.; Flanagin, A. Authorship! Authorship! Guests, Ghosts,Grafters, and the Two-Sided Coin. JAMA, J. Am. Med. Assoc. 1994 , 271 (6), 469 −471.
 
