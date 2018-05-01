@@ -1,4 +1,4 @@
-A cultural reference explanation for the NSF RAPID project name: Almost Like Maria
+A cultural reference explanation for the NSF RAPID project title: Almost Like Maria
 
 Christina Bandaragoda   
 11/2/2017
