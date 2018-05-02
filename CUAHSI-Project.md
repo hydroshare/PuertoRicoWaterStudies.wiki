@@ -5,9 +5,13 @@ The umbrella discovery location for project resources is at www.cuahsi.org/proje
 <maria2017> is the project URL and keyword to apply to HydroShare resources.
 
 # Code Sharing Management for Story Notebooks
+
 ** View in one click ** 
+
 ** Download ** 
+
 ** Interact ** 
+
 
 # Collaboration Governance
 
