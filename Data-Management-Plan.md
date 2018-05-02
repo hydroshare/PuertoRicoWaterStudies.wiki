@@ -15,6 +15,10 @@ All HydroShare resources have a landing page the displays the resource’s metad
  
 HydroShare will serve as the archival system for results from this project. Curated research products (e.g., datasets, models, etc.) published in HydroShare are citable for use in peer-reviewed journal articles, conference presentations and proceedings, and other formal publications using a formal digital object identifier (DOI). HydroShare and all of its attendant systems are hosted on fault-tolerant, enterprise-class servers dedicated to the HydroShare system and housed in the Renaissance Computing Institute’s (RENCI’s) managed, climate controlled, UPS-backed information technology facility, ensuring the reliability of the HydroShare system. All source code developed as part of this project will be openly shared in GitHub repositories associated with the HydroShare project.
 
+# Guidelines for metadata management using the CUAHSI Project and HydroShare Resources.
+The umbrella discovery location for project resources is at www.cuahsi.org/projects/maria2017
+<maria2017> is the keyword to apply to HydroShare resources.
+Hydroshare metadata fields for Owner, AUthor, Contributor, and Funding will be annually updated to compile a list of project collaborators and related code, data, and 
 # Drinking water campaign data protection and sharing
 
 1. Drinking water campaign data collected by this project will be made publicly available on HydroShare when peer-reviewed articles reporting the data are submitted or at the end of the funded project, whichever comes first.
