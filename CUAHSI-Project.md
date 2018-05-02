@@ -1,6 +1,15 @@
 ### Plans for using the CUAHSI Project and HydroShare Resources.
+
+## Strategies to maintain contribution provenance
 The umbrella discovery location for project resources is at www.cuahsi.org/projects/maria2017
-<maria2017> is the keyword to apply to HydroShare resources.
+<maria2017> is the project URL and keyword to apply to HydroShare resources.
+
+# Code Sharing Management for Story Notebooks
+** View in one click ** 
+** Download ** 
+** Interact ** 
+
+# Collaboration Governance
 
 Hydroshare metadata fields for Owner, Author, Contributor, and Funding will be annually updated to compile a list of project collaborators and related code, data, and scientific contributions. 
 
