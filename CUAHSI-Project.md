@@ -1,4 +1,4 @@
-### Plans for using the CUAHSI Project and HydroShare Resources.
+## This is a planning document for using the CUAHSI Project and HydroShare Resources.
 
 ## Strategies to maintain contribution provenance
 The umbrella discovery location for project resources is at www.cuahsi.org/projects/maria2017
