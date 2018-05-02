@@ -6,11 +6,11 @@ The umbrella discovery location for project resources is at www.cuahsi.org/proje
 
 # Code Sharing Management for Story Notebooks
 
-** View in one click ** 
+**View in one click ** 
 
-** Download ** 
+**Download ** 
 
-** Interact ** 
+**Interact ** 
 
 
 # Collaboration Governance
