@@ -4,7 +4,7 @@
 The umbrella discovery location for project resources is at www.cuahsi.org/projects/maria2017
 <maria2017> is the project URL and keyword to apply to HydroShare resources.
 
-# Code Sharing Management for Story Notebooks
+## Code Sharing Management for Story Notebooks
 
 **View in one click** 
 
@@ -13,7 +13,7 @@ The umbrella discovery location for project resources is at www.cuahsi.org/proje
 **Interact** 
 
 
-# Collaboration Governance
+## Collaboration Governance
 
 Hydroshare metadata fields for Owner, Author, Contributor, and Funding will be annually updated to compile a list of project collaborators and related code, data, and scientific contributions. 
 
@@ -26,7 +26,17 @@ Graciela Ramirez-Toro, Puerto Rico Drinking Water Campaign and IRB Lead, Center 
 
 Jimmy Phuong, Population Health Working Group Lead, University of Washington, Biomedical and Health Informatics, PhD student
 
-Jeffery S Horsburgh, 
+Jeffery S Horsburgh, Observation Data Model (ODM2) Lead, Utah State University PI
+
+Sean Mooney, University of Washington School of Medicine PI
+
+Mark Edwards, Drinking water quality studies, Virginia Tech PI
+
+Tim Sauder, Visual Design Communication, Olin College  
+
+Jerad Bales, Community Project Website, Consortium for Universities Allied for Hydrologic Sciences, Inc. PI
+
+Christopher Lenhardt, Data Sharing RENCI PI
 
 2, Jimmy Phuong 3,  4, Kelsey Pieper 5, William Rhoads 5, Tim Ferguson-Sauder 6, Jeffery S Horsburgh 7, Jerad Bales 8, Martin Seul 8, Emily Clark 8, Sean Mooney 3, Kari Stephens 3, Erkan Istanbulluoglu 1, Julia Hart 1, Marc Edwards 5, Amy Pruden 5, Virginia Riquelme 5, Ishi Keenum 5, Ben Davis 5, Matthew Blair 5, Greg House 5, David G Tarboton 7, Amber Spackman Jones 7, Eric Hutton 9,10,11, Gregory E Tucker 9,10,11, Lynn McCready 9, Scott Dale Peckham 11, W. Christopher Lenhardt 13, Ray Idaszak 13, William G McDowell 13
 
