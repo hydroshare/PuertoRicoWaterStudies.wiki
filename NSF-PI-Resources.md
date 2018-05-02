@@ -1,3 +1,5 @@
+This project was initiated with the support of the National Science Foundation Software Infrastructure for sustained innovation (SI2) program with a Rapid Response project (RAPID; 1761673)
+
 ### Funding Acknowledgement Suggestions
 Please remember to acknowledge the following funding in your papers with text such as: 
 
