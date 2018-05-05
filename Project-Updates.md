@@ -9,7 +9,7 @@ Group consensus was developed around the following data management issues:
 
 We do not make public* the exact location of drinking water intake supplies.   This includes maintaining privacy and sharing control of digital artifacts that include Latitude and Longitude values in tables, geographic shapefiles, or mapped to a scale in print or interactive online map, that makes the location explicitly available for public viewing or machine learning.   Point locations are private**.   
 
--Privacy management for point locations is owned*** by Graciela Toro-Ramirez 
+--Privacy management for point locations is owned*** by Graciela Toro-Ramirez 
 
 **Drinking water source locations (polygon areas):** 
 
@@ -23,7 +23,7 @@ We do not make public* the source area geographic information for community drin
 
 --Privacy management for polygon areas of for the Patillas watershed system will be managed by Jim Phuong and Christina Bandaragoda for population health and water research
 
-* Public is a term we use to include data sharing and publication by publishing in a print or online article, posting to a public website, posting to a Google Drive with open or team settings beyond the control of the original data owner, and specifically with regards to the research products of the project, the data posted to HydroShare and set to ‘Public’  (sharing and licensing decisions are based on the data owner discretion). 
+*Public is a term we use to include data sharing and publication by publishing in a print or online article, posting to a public website, posting to a Google Drive with open or team settings beyond the control of the original data owner, and specifically with regards to the research products of the project, the data posted to HydroShare and set to ‘Public’  (sharing and licensing decisions are based on the data owner discretion). 
 
 ** Private is a term we use to describe data shared by the following methods (for example),  means to send data by email with written communication of privacy expectations or agreements, sharing to a Google Drive with closed sharing settings within the control of the original data owner, and specifically with regards to the research products of the project, the data posted to HydroShare and set to ‘Private’, the shareable button must be unchecked, and the a license agreement must be agreed to before downloading. 
 
