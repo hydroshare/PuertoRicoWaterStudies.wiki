@@ -3,13 +3,24 @@
 ### April 6, 2018 Meeting Summary
 In this meeting we initiated conversations to define a team approach for managing confidentiality and privacy (per US Homeland Security, Safe Drinking Water Act, and HIPAA compliance concerns).   In the [RAPID Almost Like Maria](https://drive.google.com/drive/folders/1IcjB6nIGuYIjHTqb6ltPBUMxQYfI8hBo) Project Folder, there is  a folder called [All-Hands Meetings](https://drive.google.com/drive/folders/1ygkNv1RdpZx_g4WabXJm32XZdVo5FCuy) where you can find the [Meeting Notes](https://drive.google.com/open?id=1oDEjeWm5_ZdrBUiCokDR2diQ20VZH5TrKteg3uniVkQ) 
 
-Group consensus was developed around the following data management issues:
+Group consensus is being developed around the following data management issues with project policies to support data sharing mechanisms informed by the followinng federal guidelines:
+1. Institutional Review Board CFR 46 for the protection of human subjects. [See FDA site for guidance.](https://www.fda,gov/RegulatoryInformation/Guidances/ucm126420.htm)
+
+2. Water and Wastewater systems Sector Homeland security. [See EPA site for guidance](https://www.epa.gov/homeland-security-research/water-system)
+
+3. Standards for regulated community water system baselines. [See EPA site for regulations](https://www.epa.gov/dwregdev/data-economic-analysis-drinking-water-standards)
+
+4. Standards for unregulated contaminant monitoring rule, these are monitoring reports for environmental contaminants of which there are concern and infrequent monitoring, but no established determination for regulation.  [See EPA site.](https://www.epa.gov/dwucmr)
+
+5. Safe Drinking Water Information System (SDWIS)with estimates of population served by select PWS and repository of EPA regulated locations.  [See SDWIS for Puerto Rico.](https://iaspub.epa.gov/enviro/sdw_form_v3.create_page?state_abbr=PR)
 
 **Drinking water intake locations (point locations):**
 
 We do not make public* the exact location of drinking water intake supplies.   This includes maintaining privacy and sharing control of digital artifacts that include Latitude and Longitude values in tables, geographic shapefiles, or mapped to a scale in print or interactive online map, that makes the location explicitly available for public viewing or machine learning.   Point locations are private**.   
 
 --Privacy management for point locations is owned*** by Graciela Toro-Ramirez 
+--Point locations of PRASA systems will be established after discussions and invitations to own and manage these datasets (facilitated by Graciela Toro-Ramirez)
+--Point locations of tanks in the study area and groundwater wells will be established after discussions and invitations with community operators and well owners (facilitated by Graciela Toro-Ramirez).
 
 **Drinking water source locations (polygon areas):** 
 
