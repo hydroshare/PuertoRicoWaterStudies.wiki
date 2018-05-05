@@ -19,7 +19,9 @@ Group consensus is being developed around the following data management issues w
 We do not make public* the exact location of drinking water intake supplies.   This includes maintaining privacy and sharing control of digital artifacts that include Latitude and Longitude values in tables, geographic shapefiles, or mapped to a scale in print or interactive online map, that makes the location explicitly available for public viewing or machine learning.   Point locations are private**.   
 
 --Privacy management for point locations is owned*** by Graciela Toro-Ramirez 
+
 --Point locations of PRASA systems will be established after discussions and invitations to own and manage these datasets (facilitated by Graciela Toro-Ramirez)
+
 --Point locations of tanks in the study area and groundwater wells will be established after discussions and invitations with community operators and well owners (facilitated by Graciela Toro-Ramirez).
 
 **Drinking water source locations (polygon areas):** 
