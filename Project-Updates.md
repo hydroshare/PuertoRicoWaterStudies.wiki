@@ -1,5 +1,30 @@
 
 # Latest Update
+### April 6, 2018 Meeting Summary
+In this meeting we initiated conversations to define a team approach for managing confidentiality and privacy (per US Homeland Security, Safe Drinking Water Act, and HIPAA compliance concerns).   In the [RAPID Almost Like Maria](https://drive.google.com/drive/folders/1IcjB6nIGuYIjHTqb6ltPBUMxQYfI8hBo) Project Folder, there is  a folder called [All-Hands Meetings](https://drive.google.com/drive/folders/1ygkNv1RdpZx_g4WabXJm32XZdVo5FCuy) where you can find the [Meeting Notes](https://drive.google.com/open?id=1oDEjeWm5_ZdrBUiCokDR2diQ20VZH5TrKteg3uniVkQ) 
+
+Group consensus was developed around the following data management issues:
+
+**Drinking water intake locations (point locations):**
+We do not make public* the exact location of drinking water intake supplies.   This includes maintaining privacy and sharing control of digital artifacts that include Latitude and Longitude values in tables, geographic shapefiles, or mapped to a scale in print or interactive online map, that makes the location explicitly available for public viewing or machine learning.   Point locations are private**.   
+-Privacy management for point locations is owned*** by Graciela Toro-Ramirez 
+
+Drinking water source locations (polygon areas):  
+We do not make public* the source area geographic information for community drinking water systems for areas that are less than 1 square kilometer.  We do not make public* the source area geographic information for PRASA or regulated public utility areas that are less than 1 square kilometer.   We do make public the source area polygons from source Areas Polygons from public streams.   We do make public the aggregate information on watershed source areas at the spatial scale of the municipalities in Puerto Rico (e.g. Patillas).  
+--Privacy management for polygon areas of community drinking water system is owned*** by Graciela Toro-Ramirez 
+--Privacy management for polygon areas of PRASA systems will be established after discussions and invitations to own and manage these datasets 
+--Privacy management for point locations and polygon areas of public systems will be managed by Virginia Tech Data Manager (email currently set to William Rhoads) and Christina Bandaragoda
+--Privacy management for polygon areas of for the Patillas watershed system will be managed by Jim Phuong and Christina Bandaragoda for population health and water research
+
+Water Quality Data (Values and Variables)
+TBD
+
+
+* Public is a term we use to include data sharing and publication by publishing in a print or online article, posting to a public website, posting to a Google Drive with open or team settings beyond the control of the original data owner, and specifically with regards to the research products of the project, the data posted to HydroShare and set to ‘Public’  (sharing and licensing decisions are based on the data owner discretion). 
+** Private is a term we use to describe data shared by the following methods (for example),  means to send data by email with written communication of privacy expectations or agreements, sharing to a Google Drive with closed sharing settings within the control of the original data owner, and specifically with regards to the research products of the project, the data posted to HydroShare and set to ‘Private’, the shareable button must be unchecked, and the a license agreement must be agreed to before downloading. 
+***Ownership identifies the responsible individuals and institutions managing the distribution of research products. It is at the discretion of the owner to manage email and online sharing practices to protect privacy based on their personal discretion, institutional policies, and pre-existing agreements.  With regards to the research products of this project, the data posted to HydroShare will by ‘Owned’ by the individual and/or the institutional data manager, with co-ownership and sharing settings managed by the responsible owner.  
+
+
 ### March 20, 2018 Meeting Summary
 In the [RAPID Almost Like Maria](https://drive.google.com/drive/folders/1IcjB6nIGuYIjHTqb6ltPBUMxQYfI8hBo) Project Folder, there is  a new folder called [All-Hands Meetings](https://drive.google.com/drive/folders/1ygkNv1RdpZx_g4WabXJm32XZdVo5FCuy) where you can find the [Meeting Notes](https://drive.google.com/open?id=1oDEjeWm5_ZdrBUiCokDR2diQ20VZH5TrKteg3uniVkQ) and this [March 20 2018 Shared Materials](https://drive.google.com/drive/folders/1SBnSbRKIEne2VswXfEexu4D0mBzwurjd) folder with links to William Rhoad’s slides on the [Puerto Rico Drinking Water Campaign](https://drive.google.com/open?id=1mK-_Ce-1ADWOITnPDOE66LqkaJ6jw1ol) which provide the dates at which VT projects various data products will be available.   
 
