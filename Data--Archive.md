@@ -1,3 +1,6 @@
+# Scope of Distribution 
+Clarifications on the project proposal outline the scope of communities, repositories, and data distribution we are designing for: See [PuertoRicoWaterStudies/OAC - 1810886 RAPID COLLABORATIVE RESEARCH Bandaragoda Proposal Clarifications.pdf](https://github.com/hydroshare/PuertoRicoWaterStudies/blob/master/OAC%20-%201810886%20RAPID%20COLLABORATIVE%20RESEARCH%20Bandaragoda%20Proposal%20Clarifications.pdf)
+
 # Types of Data
  
 This project will compile, document and archive drinking water quality sample data with relevant associated environmental datasets, metadata, and contextual datasets from Hurricane Maria.
