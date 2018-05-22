@@ -40,6 +40,8 @@ List for CUAHSI HIS (CZO)
 
 List for health researchers
 
+(Census Tabulated Blocks in Puerto Rico)[https://www.hydroshare.org/resource/465586ae09554febb6ddc40ddf568130/]
+
 List for CECIA
 
  
