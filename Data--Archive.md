@@ -14,9 +14,32 @@ This project compiles, documents and archives drinking water quality sample data
 # Research Products  (Work in Progress)
 
 List for HydroShare
+
+**HydroShare resources for the Luquillo CZO Sensor database**
+* [ODM2 SQLite version of database on Hydroshare](https://www.hydroshare.org/resource/e049f19dc8ba46c98754711da2ab6030/) 
+* [JupyterNotebook describing how to connect to the Hydroshare hosted version of the Luquillo CZO Sensor database.](https://www.hydroshare.org/resource/8d650d4645b3470cb28eb6bb4fbe710f/) 
+* [JupyterNotebook for browsing the Luquillo CZO Sensor database](https://www.hydroshare.org/resource/9a92fd449d5341b89fdc248e1bf17083/) 
+* [JupyterNotebook for interacting with Water One Flow web services](https://www.hydroshare.org/resource/d348d2d35f0e47d4a0e696e12196466b/)
+* USGS Data from the [National Water Information can be found at this link](https://waterdata.usgs.gov/pr/nwis/rt), with a ‘Story Notebook’, a [Jupyter Notebook for researchers to interactively access LCZO and USGS data](https://www.hydroshare.org/resource/2fd6d9d2ca16423db921f5c36fcbb073/)
+ 
+**Digital Globe remotely sensed imagery** sourced from digital globe has [Open Data for Hurricane Maria Pre-event at this link.](https://www.digitalglobe.com/opendata/hurricane-maria/pre-event) 
+
+* [Post Event data has been processed and is available at this link on Hydroshare](https://www.hydroshare.org/resource/0840d700ba454fb3b301fe9651898293/)
+* [Pre Event data is available at this link on Hydroshare](https://www.hydroshare.org/resource/1f4c09bb397b43dda0e60ba81f305dcc/)
+ 
+**NASA GLiHT Data** is Goddard's LiDAR, Hyperspectral and Thermal Mapper ([more info here](https://glihtdata.gsfc.nasa.gov/))
+
+* [GLiHT Imagery for Puerto Rico is available at this link](https://glihtdata.gsfc.nasa.gov/puertorico/index.html)
+
+
 List for VT websites
+
 List for Design-Safe (TBD)
+
 List for CUAHSI HIS (CZO)
+
 List for health researchers
+
 List for CECIA
+
  
