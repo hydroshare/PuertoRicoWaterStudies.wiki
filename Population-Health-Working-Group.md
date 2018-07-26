@@ -3,7 +3,25 @@
 
 7/26/2018 Meeting with Jim, Andrea, Christina
 
+Agenda: 
+
+* Key research questions to address
+* What are information needs and barriers?
+* What are population health use-cases identified for information?
+* Codebook development in Dedoose and figure development (based on participant P01)
+* Steps forward with future interviews zoom meeting (for virtual interviews) audio recording (video recording will still be transcribed anyways)
+* Optimal sort card-sorting (for virtual interviews)
+* IRB modification?
+
+
+Qualitative study with health researchers: 
+
 Systematic approach of treating first three interview codes as 'new' and open to new themes that emerge. 
+Change order of interview to focus on focused information. Card sort becomes a framework to later open up to include other information on needs and barriers.  
+
+1. Card sorting section generates priorities and identifies specific usability issues.
+2. Interview section focused on information needs and barriers.
+
 
 Key research questions to address
 What are information needs and barriers?
