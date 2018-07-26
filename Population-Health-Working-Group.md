@@ -1,3 +1,18 @@
+
+
+
+7/26/2018 Meeting with Jim, Andrea, Christina
+Key research questions to address
+What are information needs and barriers?
+What are population health use-cases identified for information?
+Codebook development in Dedoose and figure development (based on participant P01)
+Steps forward with future interviews 
+zoom meeting (for virtual interviews)
+audio recording (video recording will still be transcribed anyways)
+Optimal sort card-sorting (for virtual interviews)
+IRB modification?
+
+
 List of HydroShare resources
 
 Scope of deliverables currently funded
