@@ -2,6 +2,9 @@
 
 
 7/26/2018 Meeting with Jim, Andrea, Christina
+
+Systematic approach of treating first three interview codes as 'new' and open to new themes that emerge. 
+
 Key research questions to address
 What are information needs and barriers?
 What are population health use-cases identified for information?
