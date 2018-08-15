@@ -1,9 +1,7 @@
 
 # Latest Update
-
-### July 11 NSF Presentation
-[National Science Foundation Office of Advanced Cyberinfrastructure Principal Investigators Meeting in Washington, D.C.: link to citation with materials on HydroShare](https://www.hydroshare.org/resource/ded6c0e357bf4652a942116b318b463f/). 
-Other materials include the [poster](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6174965) and [slide used for Lightning Talk](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Lightning_Talk_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6175712) made available on Figshare.
+### July 11, 2018 43rd Annual Natural Hazards Workshop Researchers Meeting, Denver, CO. 
+Link to presentation [Building research software infrastructure to prevent disasters like Hurricane Maria](https://www.hydroshare.org/resource/cecc535bf45040d7863dc26b58f47847/)
 
 ### May 29, 2018 Collaborative RAPID Design Workshop in San Juan and Patillas, Puerto Rico
 [Link to Workshop materials](https://www.hydroshare.org/resource/732493def7a24b5596203401a3f23706/) made available on HydroShare.
@@ -40,6 +38,9 @@ Issues to clear up: there is some confusion on how to present the data because t
 Next steps.
  * Work with Graciela to describe sites and their status while sampling occurred.  Maps need to be anonymized.  Terminology needs to be worked to make sure the words/semantics of the hydrologic terms are being used correctly. Inorganics nomenclature (maybe the ICPNS)
 * Work on a sampling QAQC protocol document that includes: sampling protocols, Sample filtration/preparation details, analysis protocols, QAQC info.
+
+### May 1 2018 NSF Software Infrastructure for Sustained Innovation (SI2) Principal Investigators Meeting in Washington, D.C.: [link to citation with materials on HydroShare](https://www.hydroshare.org/resource/ded6c0e357bf4652a942116b318b463f/). 
+Other materials include the [poster](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6174965) and [slide used for Lightning Talk](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Lightning_Talk_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6175712) made available on Figshare.
 
 
 ### April 20, 2018 Meeting Summary
