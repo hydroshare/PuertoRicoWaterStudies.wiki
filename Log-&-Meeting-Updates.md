@@ -2,8 +2,8 @@
 # Latest Update
 
 ### July 11 Presentation
-[NSF RAPID researchers meeting presentation in Washington, D.C.: link to citation](https://www.hydroshare.org/resource/ded6c0e357bf4652a942116b318b463f/). 
-Other materials include the [poster available on Figshare](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6174965) and [slide used for Lightning Talk](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Lightning_Talk_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6175712)
+[National Science Foundation Office of Advanced Cyberinfrastructure Principal Investigators Meeting in Washington, D.C.: link to citation with materials on HydroShare](https://www.hydroshare.org/resource/ded6c0e357bf4652a942116b318b463f/). 
+Other materials include the [poster](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6174965) and [slide used for Lightning Talk](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Lightning_Talk_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6175712) made available on Figshare.
 
 ### May 24, 2018 Meeting Summary
 
