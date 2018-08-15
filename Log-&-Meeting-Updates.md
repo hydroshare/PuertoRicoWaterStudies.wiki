@@ -3,6 +3,10 @@
 ### July 11, 2018 43rd Annual Natural Hazards Workshop Researchers Meeting, Denver, CO. 
 Link to presentation [Building research software infrastructure to prevent disasters like Hurricane Maria](https://www.hydroshare.org/resource/cecc535bf45040d7863dc26b58f47847/)
 
+### June 26-30, 2018 Meshing with Data Hackathon, San Juan, Puerto Rico
+[HACKING COMMUNICATIONS SOLUTIONS FOLLOWING NATURAL DISASTERS - Read the blogpost](http://freshwater.uw.edu/2018/07/17/meshing-with-data-hacking-communications-solutions-following-natural-disasters/)
+Freshwater Initiative student Jimmy Phuong is a UW School of Medicine PhD Candidate in Biomedical Informatics and Medical Education studying computationally intensive, data-driven knowledge discovery in health research.  He is currently facilitating the collection of spatio-temporal, socio-demographic data in Puerto Rico following Hurricane Maria. In June 2018, he had the opportunity to participate in Meshing with Data, a 43-hour hackathon which brought together computer scientists, software engineers, and other scientists to innovate solutions to communications problems following natural disasters.  This work was made possible after the May 29 Workshop (see below) with the collaboration of Dr. Patricia Ordonez, a Professor of Biomedical Informatics at the University of Puerto Rico at Rio Piedras and Dr. Graciela Ramirez-Toro, Director of Center for Environmental Education Conservation and Research at the Inter American University of Puerto Rico, and support of the National Science Foundation RAPID research and Earth System Information Partners Lab awards.  
+
 ### May 29, 2018 Collaborative RAPID Design Workshop in San Juan and Patillas, Puerto Rico
 [Link to Workshop materials](https://www.hydroshare.org/resource/732493def7a24b5596203401a3f23706/) made available on HydroShare.
 
