@@ -9,6 +9,24 @@ Other materials include the [poster](https://figshare.com/articles/NSF_SI2_Colla
 [Link to Workshop materials](https://www.hydroshare.org/resource/732493def7a24b5596203401a3f23706/) made available on HydroShare.
 
 ### May 24, 2018 Meeting Summary
+StoryMap: We had a discussion of photo data planning as an option to  use field pictures from public streams - Miguel will follow up with William on instructions for adding this data to StoryMap. Amber will give suggestions for adding photos as a HydroShare resource.  Option 1. Public photos  stay public and go to Story Map, system summaries would be de-identified.  Option 2. Private photos stay private linked to Ben’s schematics with de identified naming from the data spreadsheet linked to the system names. 
+ 
+Summer presentations: Links to slides and posters for presentations in Puerto Rico and summer conferences are shared by email and in meeting notes, and when finished, on this meeting summary with links to where the materials are published.  Team instructions for adding metadata: 
+ 
+Instructions: Go to www.hydroshare.org   Sign up.  Activate in email. Go to Collaborate. Search Puerto Rico Water Studies. Ask to Join. (Group managers will give Edit permissions).  Click on Resources. The two links above are on this list.  Go to the resource page, Edit fields for Author, Funding, Contributors etc.   Review digital citation format.  
+If you run into any questions or issues - report and discuss on the HydroShare/PuertoRicoWaterStudies Github repository- Github Issue to recover from any glitches
+ 
+Data Sharing Guidelines: A template in development is available at this HydroShare resource.  Chris Lenhardt will catalogue permissions by dataset and Graciela will update after seeing suggestions.  https://www.hydroshare.org/resource/732493def7a24b5596203401a3f23706/data/contents/RAPID_Data_sharing_guidelines_draft_20180521.docx
+ 
+Design Workshop May 29 Planning: Agenda set for presentations by Graciela, Melitza, Fernando, William and Christina, Card sorting exercise and Human Centered Design exercises were discussed.  Focus on exploring the ‘no power’ scenario was decided. 
+ 
+Expected Workshop Outcomes: 
+1.	User driven data priorities by scenario card sorting
+2.	Recruitment for Design Interviews for population health data
+3.	Collaborative Design for Information Distribution
+4.	RAPID project refined personas
+5.	Puerto Rico Water Studies Group collaborative authorship experiment (this resource)
+
 
 ### May 9, 2018
 
