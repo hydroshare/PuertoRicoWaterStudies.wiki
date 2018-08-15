@@ -29,6 +29,18 @@ Expected Workshop Outcomes:
 
 
 ### May 9, 2018
+The format of the water quality data was presented, covering some aspects of QAQC and sample processing.  The Virginia Tech group developed a spreadsheet to populate data and sampling sites with QAQC Ben Davis who  worked on sampling trip to Puerto RIco: 6-drinking water systems, 3 surface water systems, 1 drinking water plant, 1 wastewater treatment plant.  The goal is to document clearly in a data publication what was done, where samples were taken, why samples were taken, how samples were named, etc. GPS points need to be reconciled.    Sample Inventory Master Ishi Keenum showed a sample data worksheet: columns are color coded according to endpoint category (and their box and replicate IDs).  
+1. Comprehensive name: concat of col B thru J
+2. Col Z thru CH: {chem element}_{solubility limit & filtered?}_{minimum detection limit}
+3. Col CJ thru CR - results are in the corresponding columns CS thru DA (??)
+Mapping the raw data to result endpoints might need to chunk out subsets of the column as a subset data set.  Chunking of the data comes as they decide what to study and may be dependent upon results that are still coming in.  They plan to produce “bite-sized” chunks of the data for use with specific analyses and these will likely be shared with R code, etc.  
+ 
+Issues to clear up: there is some confusion on how to present the data because they aren’t sure what is wanted for the “model” - but also from the cyberinfrastructure/data sharing/publication side of things.  CECIA and VT have different data sheet formats. Chemical data results perhaps more straightforward for interpretation; bacterial data results may have more nuances for interpretation.  
+ 
+Next steps.
+ * Work with Graciela to describe sites and their status while sampling occurred.  Maps need to be anonymized.  Terminology needs to be worked to make sure the words/semantics of the hydrologic terms are being used correctly. Inorganics nomenclature (maybe the ICPNS)
+* Work on a sampling QAQC protocol document that includes: sampling protocols, Sample filtration/preparation details, analysis protocols, QAQC info.
+
 
 ### April 20, 2018 Meeting Summary
 Miguel Leon presented his work on  Environmental Data Archive Contents, Examples of Data Access, Technology and Data Formats.  [A recording of the meeting is available on Youtube at this link](https://www.youtube.com/watch?v=JBzFWNfJufU&feature=youtu.be).  [The Power Point Presentation shared in the April 20 meeting is available on HydroShare.](https://www.hydroshare.org/resource/5b423fd666174214962afe905873f308/). Research products now available on HydroShare include: 
