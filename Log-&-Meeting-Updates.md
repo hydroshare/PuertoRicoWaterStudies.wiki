@@ -1,5 +1,12 @@
 
 # Latest Update
+
+### July 11 [NSF RAPID researchers meeting presentation in Washington, D.C.: link to citation](https://www.hydroshare.org/resource/ded6c0e357bf4652a942116b318b463f/). Other materials include the [poster available on Figshare](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6174965) and [slide used for Lightning Talk](https://figshare.com/articles/NSF_SI2_Collaborative_RAPID_Lightning_Talk_Building_infrastructure_to_prevent_disasters_like_Hurricane_Maria/6175712)
+
+### May 24, 2018 Meeting Summary
+
+### May 9, 2018
+
 ### April 20, 2018 Meeting Summary
 Miguel Leon presented his work on  Environmental Data Archive Contents, Examples of Data Access, Technology and Data Formats.  [A recording of the meeting is available on Youtube at this link](https://www.youtube.com/watch?v=JBzFWNfJufU&feature=youtu.be).  [The Power Point Presentation shared in the April 20 meeting is available on HydroShare.](https://www.hydroshare.org/resource/5b423fd666174214962afe905873f308/). Research products now available on HydroShare include: 
 
