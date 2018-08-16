@@ -13,6 +13,7 @@ information systems
 Peer-reviewed journal publication towards completion of a PhD Disseration in Biomedical Informatics by Jim Phuong
 
 **Expected long-term outcomes**
+
 Advances in integrating health and environmental data models; new proposals and projects between UW Medicine & Engineering in collaboration with academic and stakeholder partners in Puerto Rico and other regions. 
 
 **Collaborators**
@@ -22,19 +23,14 @@ Jim Phuong: PhD Student, Department of Biomedical Informatics and Health Educati
 Dr. Christina Bandaragoda: NSF RAPID PI: Civil & Environmental Engineering Department, University of Washington
 
 
-Qualitative study with health researchers: 
+**Qualitative study with health researchers** 
 
-Systematic approach of treating first three interview codes as 'new' and open to new themes that emerge. 
-Change order of interview to focus on focused information. Card sort becomes a framework to later open up to include other information on needs and barriers.  
+We are using a systematic approach of treating the first three interview codes as 'new', and explore how new themes emerge, with IRB approval for up to 20 in person and remote interviews.   The interview has two parts: starting with card sorting to generate priorities and identifies specific usability issues. The card sort becomes a framework to focus on specific information on needs and barriers for the health researcher.  
 
-1. Card sorting section generates priorities and identifies specific usability issues.
-2. Interview section focused on information needs and barriers.
+**Scenario**
+A hurricane has hit a remote island territory. There are reports that there is no power or clean drinking water.  What data is available? What other information is needed for decision-making? What information is needed for population health researchers to work towards preventing water-borne disease and other health impacts after the event, and in advance of future events?  Baseline information includes economic status before and after hurricane, as well as location of the event and vulnerable populations. 
 
-
-____Key research questions to address____
+**Key research questions to address**
 What are information needs and barriers?
 What are population health use-cases identified for information?
 What is the mental health and physical health and socioeconomic factors affected by the hurricanes? 
-
-_Scenario _ 
-A hurricane has hit a remote island territory. There are reports that there is no power or clean water.  What data is available? What other information is needed for decision-making?  Economic status before and after hurricane. Location. Vulnerable populations. 
