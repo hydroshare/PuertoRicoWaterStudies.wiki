@@ -1,5 +1,19 @@
 
 
+Aim: Assess information needs, use-cases, and design recommendations for considering population health
+outcomes and risks in disaster scenarios.
+Activities: 
+1. Conduct informational interviews to gather feedback about what has worked and not worked with past
+collaborative networks and/or integration of new technologies (e.g., data, software, methods)
+2. Identify population health researcher information prioritizations for water-related disaster scenarios
+3. Identify data gaps in the disaster scenario that may be addressed with environmental and clinical
+information systems
+** Expected near-term outcome:** Peer-reviewed journal publication towards completion of a PhD Disseration in Biomedical Informatics by Jim Phuong
+Proposed long-term outcome: improved communications, proposals, and new projects between UW Medicine & Engineering in collaboration with academic and stakeholder partners in Puerto Rico and other regions. 
+
+Collaborators
+Jim Phuong: PhD Student, Department of Biomedical Informatics and Health Education, University of Washington
+
 
 7/26/2018 Meeting with Jim, Andrea, Christina
 
