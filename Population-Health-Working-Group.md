@@ -18,10 +18,15 @@ Advances in integrating health and environmental data models; new proposals and 
 
 **Collaborators**
 
-Jim Phuong: PhD Student, Department of Biomedical Informatics and Health Education, University of Washington
+Jim Phuong: PhD Student, Department of Biomedical Informatics and Medical Education, University of Washington
 
-Dr. Christina Bandaragoda: NSF RAPID PI: Civil & Environmental Engineering Department, University of Washington
+Christina Bandaragoda, PhD: NSF RAPID PI, Civil & Environmental Engineering Department, University of Washington
 
+Sean Mooney, PhD: Chief Research Information Officer (CRIO), UW Medicine; Professor, Biomedical Informatics and Medical Education
+
+Kari Stephens, PhD: Professor of Psychiatry and Behavioral Sciences and an adjunct assistant professor of Biomedical Informatics and Medical Education.
+
+Andrea Hartzler, PhD: Associate Professor of Biomedical Informatics and Medical Education.
 
 **Qualitative study with health researchers** 
 
