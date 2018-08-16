@@ -36,6 +36,10 @@ We are using a systematic approach of treating the first three interview codes a
 A hurricane has hit a remote island territory. There are reports that there is no power or clean drinking water.  What data is available? What other information is needed for decision-making? What information is needed for population health researchers to work towards preventing water-borne disease and other health impacts after the event, and in advance of future events?  Baseline information includes economic status before and after hurricane, as well as location of the event and vulnerable populations. 
 
 **Key research questions to address**
+
 What are information needs and barriers?
+
 What are population health use-cases identified for information?
+
 What is the mental health and physical health and socioeconomic factors affected by the hurricanes? 
+
