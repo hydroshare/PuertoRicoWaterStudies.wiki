@@ -3,19 +3,19 @@
 **Introduction:**  
 Goal is to publish a RAPID data archive after a hurricane.  Describe need for environmental and drinking water samples in order for health researchers to study hurricane impacts on water-related health issues due to water contamination.    Can we use a community repository to archive data? What tools were needed that we did not anticipate?  (Data sharing agreement, pre-arranged agreements for local researcher to be included in the RAPID project, re-distribution plan for results to be designed for public sharing, community, and household distribution).  How did the effort make additional analysis possible?  What other support was needed ? (CECIA relationships, CUAHSI, HydroShare, 2017 Hurricane archive, NSF Pires, VT lab etc. others?) 
  
-**Methods: ** 
+**Methods:** 
 Describe the framework and data models for publication: CI & data science methods for archiving followed by methods for collecting CZO, drinking water campaign, and health researcher needs.  [short compressed versions of what appears in full papers for each]
  
-**Results: **
+**Results:**
 _PhD paper example_ -- Collect Field Data -Analyze-Publish Workflow 1: lab to sequencing repository publication - need general description but we RAPID CI will not change. (Background on existing publication process + new process for Ishi/Ben work) -
 _Synthesis paper example_ --Collect Published Data- Collect New Data -Analyze-Publish Workflow 2:  get data from DNA repo or other datasets into analysis software environment to work with other RAPID data and source area (Background on CECIA collaborations + new process for synthesizing over multiple field campaigns for RAPID and multi-event or cumulative analysis).  Data inputs to Analysis example:  Water quality (Mother ship) data ODM2 sql lite database, Bring in Qiita data
 Bring in source area data, Do analysis for data products listed. 
  
-**Discussion: **
+**Discussion:**
 Describe how these steps enhance our ability to analyze data and expand to multiple dimensions.  How do we learn from this disaster to prepare for the future? Especially with proof of concept for spatial analysis.  - source area + WQ data design for VT crew to give feedback.  Map of six inlets, source watershed drainage area, known contaminant sources, drainage area aggregated water quality. 
 What’s new: import data from DNA repo to a Jupyter Notebook for analysis with source area and other WQ data.  Standards. 
  
-**Conclusions: **
+**Conclusions:**
 RAPIDs and post-disaster researchers working together is hard work, but cyberinfrastructure that supports standardization, machine and human readability, and protects privacy has worked to promote sharing and FAIR and made new scientific analyses possible (what are these?).  Amber, Jeff, Christina - get the data all in one place. CECIA + VT crew- demonstrate usability of the data with expanded analysis.  The resulting infrastructure and system (standards, agreements, logistics) reduces uncertainty related to data sharing and publication, in support of spending more efforts on 1) advanced spatio-temporal analysis and 2) supporting communities taking actions based on the new shared knowledge.
 
 # Scope of Distribution 
@@ -51,20 +51,20 @@ List for HydroShare
 
 * [GLiHT Imagery for Puerto Rico is available at this link](https://glihtdata.gsfc.nasa.gov/puertorico/index.html)
 
-**Drinking Water Campaign Data Archive: **
+**Drinking Water Campaign Data Archive:**
 
 Eight individual data products at various sharing Tiers designed for privacy protection and accessibility. 
 
-Tier 1: overview Patillas map on drinking water quality in a paper or public streams; Patillas scale
+1. Tier 1: overview Patillas map on drinking water quality in a paper or public streams; Patillas scale
 
-Tier 2: community level data distribution. Finer resolution for community feedback. Deliverable: community map for CECIA system training technology tools
+2. Tier 2: community level data distribution. Finer resolution for community feedback. Deliverable: community map for CECIA system training technology tools
 * 6 custom deliverables
 * Public stream data example
 * Source area watershed information; custom watershed scale
 
-Tier 3: location specific data with privacy safeguards to protect residents. 
+3. Tier 3: location specific data with privacy safeguards to protect residents. 
 * 5-10 examples; sharing is controlled by individual data ‘owners’
-Tier 4: Data archive/Mothership privacy protected versions with personal and geolocation information never made public, but available for research based on data sharing agreement
+4. Tier 4: Data archive/Mothership privacy protected versions with personal and geolocation information never made public, but available for research based on data sharing agreement
  * Serialized, standardized tables with code to convert to cross-tabulated tables.
 
 **Data Archive Deliverables for Data Sharing Agreement Design:**
