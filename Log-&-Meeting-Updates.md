@@ -1,6 +1,8 @@
 
 # Latest Update
 ### Aug 16 & Aug 17 Meeting Summary 
+[Link to Tasks in progress when Kelsey and Christina work on Source Areas in North Carolina.](https://github.com/hydroshare/PuertoRicoWaterStudies/issues/21) 
+[Link to Tasks related to Aug 16 & 17 discussions on how to deliver the drinking water campaign samples in a data archive](https://github.com/hydroshare/PuertoRicoWaterStudies/issues/11)
 
 **Publication of Genomic/microbial data:** Sharing microbial data is sometimes specified by the journal - the journal may mandate where the data have to be made available.  The primary problem is that there is no standardized format. Currently labs just is to pick their own format.  The preference is to have one standard format for this type of data to be stored.  Questions for WQ labs:   If there is a trusted domain specific repository, publish there and reference in HydroShare.  Which repo is best ?  For our case, it is simpler to keep a diverse study and data products together in one repo (e.g. HydroShare)? What are the expectations to make use of the University repository (e.g. MetaStorm  + UW library)
  The key is to make it accessible and publicly available, with a focus on the target research audience and community trusted repositories that are well supported.  The ddopt format that Qiita (Cheetah) is using (https://qiita.ucsd.edu/) 
