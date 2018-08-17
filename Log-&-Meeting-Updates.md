@@ -1,5 +1,16 @@
 
 # Latest Update
+### Aug 16 & Aug 17 Meeting Summary 
+
+**Publication of Genomic/microbial data:** Sharing microbial data is sometimes specified by the journal - the journal may mandate where the data have to be made available.  The primary problem is that there is no standardized format. Currently labs just is to pick their own format.  The preference is to have one standard format for this type of data to be stored.  Questions for WQ labs:   If there is a trusted domain specific repository, publish there and reference in HydroShare.  Which repo is best ?  For our case, it is simpler to keep a diverse study and data products together in one repo (e.g. HydroShare)? What are the expectations to make use of the University repository (e.g. MetaStorm  + UW library)
+ The key is to make it accessible and publicly available, with a focus on the target research audience and community trusted repositories that are well supported.  The ddopt format that Qiita (Cheetah) is using (https://qiita.ucsd.edu/) 
+ 
+**Data model formats** Cross tabulated data gives people a better overall idea of what is available/results for any given sample.  This is visually easier to digest than long format data; visual confirmations (by people looking at the data)  tend to be done in short format (cross-tab).  Analysis is usually done in long format.  About 30% of the VT analysis is in short format (cross tabulated), the data is put into a CSV file and then uploads to R - R tends to like data in a long format (serial).   In summary, data needs to be machine and human readable.  We will have a process for inputing data in serial (long form) and develop code to convert to cross-tab (short form).  
+ 
+The [Data Archive Paper outline and list of products](https://github.com/hydroshare/PuertoRicoWaterStudies/wiki/Data--Archive-Paper) in the archive is emerging here -  to use as a starting point for discussions in Aug 24 meetings.  
+ 
+The [Data Management plan has been updated](https://github.com/hydroshare/PuertoRicoWaterStudies/wiki/Data-Management-Plan) with specific bullets of data products that are public and private for either explicitly including in the Data Sharing Agreement, or to be sure it's clear how to protect and use these data products.  
+
 ### July 11, 2018 43rd Annual Natural Hazards Workshop Researchers Meeting, Denver, CO. 
 Link to presentation [Building research software infrastructure to prevent disasters like Hurricane Maria](https://www.hydroshare.org/resource/cecc535bf45040d7863dc26b58f47847/)
 
