@@ -30,3 +30,18 @@ Hydroshare metadata fields for Owner, AUthor, Contributor, and Funding will be a
 
 Reference for HIPAA identifier to remove
 https://cphs.berkeley.edu/hipaa/hipaa18.html
+
+## Data Archive Deliverables for Data Sharing Agreement Design
+
+Publicly distributed on HydroShare, journals, websites, etc. 
+
+* Patillas map summary on post-maria drinking water quality; includes data sharing agreement and description of private data and how to contact to use the research. 
+* Deidentified/template example of a community system result
+* public stream water quality result  with source area info
+* deidentified/template example CI.
+
+Privately distributed/private on HydroShare: 
+* community system results (6)
+* Source area watersheds for all areas of interest in study areas
+* Household results 
+* Long form table with code to convert from long form tables to short form tables
