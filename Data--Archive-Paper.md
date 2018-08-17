@@ -11,10 +11,16 @@ Goal is to publish a RAPID data archive after a hurricane.  Describe need for en
 **Methods:** 
 Describe the framework and data models for publication: CI & data science methods for archiving followed by methods for collecting CZO, drinking water campaign, and health researcher needs.  [short compressed versions of what appears in full papers for each]
  
-**Results:**
-_PhD paper example_ -- Collect Field Data -Analyze-Publish Workflow 1: lab to sequencing repository publication - need general description but we RAPID CI will not change. (Background on existing publication process + new process for Ishi/Ben work) -
-_Synthesis paper example_ --Collect Published Data- Collect New Data -Analyze-Publish Workflow 2:  get data from DNA repo or other datasets into analysis software environment to work with other RAPID data and source area (Background on CECIA collaborations + new process for synthesizing over multiple field campaigns for RAPID and multi-event or cumulative analysis).  Data inputs to Analysis example:  Water quality (Mother ship) data ODM2 sql lite database, Bring in Qiita data
-Bring in source area data, Do analysis for data products listed. 
+**Results:**  Three specific examples (may include mild integration), and one synthesis example that attempts to put a bit of everything into an example analysis.  
+
+_PhD in Env Eng. paper example_ -- Collect Field Data -Analyze-Publish Workflow 1: lab to sequencing repository publication - need general description but we RAPID CI will not change. (Background on existing publication process + new process for Ishi/Ben work) -
+
+_PhD in Biomed informatics paper example_ discuss design and qualitiative data for archive users
+
+_Environmental data pubication and analysis synthesis example_  HIS plus ODM2 plus HydroShare from CZO data
+
+_Synthesis paper example_ --Collect Published Data- Collect New Data -Analyze-Publish Workflow 4:  get data from DNA repo or other datasets into analysis software environment to work with other RAPID data and source area (Background on CECIA collaborations + new process for synthesizing over multiple field campaigns for RAPID and multi-event or cumulative analysis).  Data inputs to Analysis example:  Water quality (Mother ship) data ODM2 sql lite database, Bring in Qiita data
+Bring in source area data, climate data?, Do analysis for data products listed. 
  
 **Discussion:**
 Describe how these steps enhance our ability to analyze data and expand to multiple dimensions.  How do we learn from this disaster to prepare for the future? Especially with proof of concept for spatial analysis.  - source area + WQ data design for VT crew to give feedback.  Map of six inlets, source watershed drainage area, known contaminant sources, drainage area aggregated water quality. 
