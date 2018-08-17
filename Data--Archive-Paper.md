@@ -1,7 +1,12 @@
 **Nature Scientific Data Paper Outline**
- 
+
+Nature Scientific Data target: Scientific Data primarily publishes Data Descriptors, a new type of publication that provides detailed descriptions of research datasets, including the methods used to collect the data and technical analyses supporting the quality of the measurements. Data Descriptors focus on helping others reuse data, rather than testing hypotheses, or presenting new interpretations, methods or in-depth analyses.  Scientific Data also welcomes submissions describing analyses or meta-analyses of existing data, and original articles on systems, technologies and techniques that advance data sharing and reuse to support reproducible research.
+
+**Title: Building cyberinfrastructure for preventing drinking water disasters: an experiment with advanced data sharing after Hurricane Maria in Puerto Rico**
+[ original article on systems, technologies and techniques that advance data sharing and reuse to support reproducible research ]
+
 **Introduction:**  
-Goal is to publish a RAPID data archive after a hurricane.  Describe need for environmental and drinking water samples in order for health researchers to study hurricane impacts on water-related health issues due to water contamination.    Can we use a community repository to archive data? What tools were needed that we did not anticipate?  (Data sharing agreement, pre-arranged agreements for local researcher to be included in the RAPID project, re-distribution plan for results to be designed for public sharing, community, and household distribution).  How did the effort make additional analysis possible?  What other support was needed ? (CECIA relationships, CUAHSI, HydroShare, 2017 Hurricane archive, NSF Pires, VT lab etc. others?) 
+Goal is to publish a RAPID data archive after a hurricane.  Describe need for environmental and drinking water samples in order for health researchers to study hurricane impacts on water-related health issues due to water contamination.    Can we use a community repository to archive data? What tools were needed that we did not anticipate?  (Data sharing agreement, pre-arranged agreements for local researcher to be included in the RAPID project, re-distribution plan for results to be designed for public sharing, community, and household distribution).  How did the effort make additional analysis possible?  What other support was needed ? (CECIA relationships, CUAHSI, HydroShare, 2017 Hurricane archive, NSF Pires, VT lab etc. others?)  Paragraphs: Background on need, data sharing, reuse, and reproducible research. 
  
 **Methods:** 
 Describe the framework and data models for publication: CI & data science methods for archiving followed by methods for collecting CZO, drinking water campaign, and health researcher needs.  [short compressed versions of what appears in full papers for each]
