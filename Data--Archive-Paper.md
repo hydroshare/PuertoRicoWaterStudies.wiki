@@ -53,34 +53,20 @@ List for HydroShare
 
 **Drinking Water Campaign Data Archive:**
 
-Eight individual data products at various sharing Tiers designed for privacy protection and accessibility. 
+Eight individual data products at various Sharing Tiers designed for privacy protection and accessibility. 
 
 1. Tier 1: overview Patillas map on drinking water quality in a paper or public streams; Patillas scale
 
 2. Tier 2: community level data distribution. Finer resolution for community feedback. Deliverable: community map for CECIA system training technology tools
-* 6 custom deliverables
-* Public stream data example
-* Source area watershed information; custom watershed scale
+   * 6 custom deliverables
+   * Public stream data example
+   * Source area watershed information; custom watershed scale
 
 3. Tier 3: location specific data with privacy safeguards to protect residents. 
-* 5-10 examples; sharing is controlled by individual data ‘owners’
+   * 5-10 examples; sharing is controlled by individual data ‘owners’
 4. Tier 4: Data archive/Mothership privacy protected versions with personal and geolocation information never made public, but available for research based on data sharing agreement
- * Serialized, standardized tables with code to convert to cross-tabulated tables.
+    * Serialized, standardized tables with code to convert to cross-tabulated tables.
 
-**Data Archive Deliverables for Data Sharing Agreement Design:**
-
-Publicly distributed on HydroShare, journals, websites, etc. 
-
-* ai  - Patillas map summary on post-maria drinking water quality; includes data sharing agreement and description of private data and how to contact to use the research. 
-* bi  deidentified/template example of a community system result
-* bii. public stream water quality result  with source area info
-* ci., deidentified/template example CI.
-
-Privately distributed/private on HydroShare: 
-* bi, community system results (6)
-* biii  Source area watersheds for all areas of interest in study areas
-* ci:   Household results 
-* d:  long form table with code to convert from long form tables to short form tables
 
 ## Other locations where data is available
 
