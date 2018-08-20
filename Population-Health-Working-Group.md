@@ -1,4 +1,4 @@
-The aim of this group is to assess information needs, use-cases, and design recommendations for considering population health outcomes and risks in disaster scenarios as part of collaboration between UW School of Medicine and the College of Engineering funded in part by the National Science Foundation RAPID program. 
+The aim of this group is to assess information needs, use-cases, and design recommendations for considering population health outcomes and risks in disaster scenarios as part of collaboration between UW School of Medicine and the College of Engineering funded in part by the National Science Foundation RAPID program. The heterogeneous datasets from Puerto Rico after Hurricane Maria could contribute crucial information about geospatial factors and population health trends in the wake of mass resource and infrastructure loss. The efforts to archive and integrate these datasets will highlight unmet cyberinfrastructure needs (Objective 2; RAPID project 2017-2018).
 
 **Activities**
 
