@@ -66,18 +66,23 @@ List for HydroShare
 
 Eight individual data products at various Sharing Tiers designed for privacy protection and accessibility. 
 
-1. Tier 1: overview Patillas map on drinking water quality in a paper or public streams; Patillas scale
+1. Tier 1: General region info. Table of all data.  Generic-Public-Anonymous: overview Patillas map on drinking water quality in a paper or public streams; Patillas scale
 
-2. Tier 2: community level data distribution. Finer resolution for community feedback. Deliverable: community map for CECIA system training technology tools
+2. Tier 2a: Utility and household owner: Community specific data used by operators about their utility; community level data distribution. Utility workers. Finer resolution for community feedback. Deliverable: community map for CECIA system training technology tools
    * 6 custom deliverables
    * Public stream data example
    * Source area watershed information; custom watershed scale
 
-3. Tier 3: location specific data with privacy safeguards to protect residents. 
+3. Tier 2b: Household location specific data with privacy safeguards to protect residents.  Household residents; default is private; they can make data public.
    * 5-10 examples; sharing is controlled by individual data ‘owners’
-4. Tier 4: Data archive/Mothership privacy protected versions with personal and geolocation information never made public, but available for research based on data sharing agreement
+
+4. Tier 3: All data all location info. Research team has now. OR Graciela shares with data sharing agreement.  Data archive/Mothership privacy protected versions with personal and geo-location information never made public, but available for research based on data sharing agreement.  Household addresses are kept offline in HIPAA compliant manner by Graciela. 
     * Serialized, standardized tables with code to convert to cross-tabulated tables.
 
+Products: 
+Residents -> receive WQ reports
+Utilities -> WQ reports and tabulated data
+Researchers -> deindentified serialized data
 
 ## Other locations where data is available
 
