@@ -28,6 +28,8 @@ Kari Stephens, PhD: Professor of Psychiatry and Behavioral Sciences and an adjun
 
 Andrea Hartzler, PhD: Associate Professor of Biomedical Informatics and Medical Education.
 
+Patricia Ordóñez, PhD: Associate Professor, Department of Computer Science, University of Puerto Rico Rio Piedras
+
 **Qualitative study with health researchers** 
 
 We are using a systematic approach of treating the first three interview codes as 'new', and explore how new themes emerge, with IRB approval for up to 20 in person and remote interviews.   The interview has two parts: starting with card sorting to generate priorities and identifies specific usability issues. The card sort becomes a framework to focus on specific information on needs and barriers for the health researcher.  
