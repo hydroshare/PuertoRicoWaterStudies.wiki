@@ -52,10 +52,12 @@ List for HydroShare
 * [JupyterNotebook for browsing the Luquillo CZO Sensor database](https://www.hydroshare.org/resource/9a92fd449d5341b89fdc248e1bf17083/) 
 * [JupyterNotebook for interacting with Water One Flow web services](https://www.hydroshare.org/resource/d348d2d35f0e47d4a0e696e12196466b/)
 * USGS Data from the [National Water Information can be found at this link](https://waterdata.usgs.gov/pr/nwis/rt), with a ‘Story Notebook’, a [Jupyter Notebook for researchers to interactively access LCZO and USGS data](https://www.hydroshare.org/resource/2fd6d9d2ca16423db921f5c36fcbb073/)
+
+**ArcGIS Online Story Map**
+* [Hurricane Maria in Puerto Rico 2017 Story Map](https://cuahsi.maps.arcgis.com/apps/MapSeries/index.html?appid=972615792d0144f4aa8e7353190ba940)
+
  
 **Digital Globe remotely sensed imagery** sourced from digital globe has [Open Data for Hurricane Maria Pre-event at this link.](https://www.digitalglobe.com/opendata/hurricane-maria/pre-event) 
-
-**ArcGIS Online Story Map** * [Hurricane Maria in Puerto Rico 2017 Story Map](https://cuahsi.maps.arcgis.com/apps/MapSeries/index.html?appid=972615792d0144f4aa8e7353190ba940)
 
 * [Post Event data has been processed and is available at this link on Hydroshare](https://www.hydroshare.org/resource/0840d700ba454fb3b301fe9651898293/)
 * [Pre Event data is available at this link on Hydroshare](https://www.hydroshare.org/resource/1f4c09bb397b43dda0e60ba81f305dcc/)
